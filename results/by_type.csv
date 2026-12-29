@@ -1,0 +1,5 @@
+arch,simple,multi_step,calculation,unanswerable
+1 Full context,100.0,87.5,91.7,100.0
+2 RAG,90.0,50.0,50.0,100.0
+3 Agent,100.0,81.2,83.3,100.0
+4 Agent + verifier,100.0,81.2,83.3,100.0

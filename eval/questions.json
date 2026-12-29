@@ -1,0 +1,355 @@
+{
+  "documents": {
+    "brain": {
+      "file": "brain_models.pdf",
+      "title": "Mapping our dynamic minds (Kringelbach & Deco), Aeon, 22 Dec 2026, 3,200 words, ed. Nigel Warburton"
+    },
+    "neanderthal": {
+      "file": "neanderthals.pdf",
+      "title": "The hominin in the mirror (Peter Sahlins), Aeon, 21 Dec 2026, 3,400 words, ed. Pam Weintraub"
+    },
+    "alphafold": {
+      "file": "ai_science_tool.pdf",
+      "title": "Structural limits (Gregor Greslehner), Aeon, 15 Dec 2026, 3,100 words, ed. Nigel Warburton"
+    },
+    "hartz": {
+      "file": "louis_hartz.pdf",
+      "title": "Liberal absolutism (Harvey Neptune), Aeon, 14 Dec 2026, 4,600 words, ed. Sam Haselby"
+    }
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "type": "simple",
+      "question": "What word did Leonardo da Vinci coin that the brain-modelling essay links to brain dynamics?",
+      "reference_answer": "'Turbolenza' (turbulence), coined more than 500 years ago.",
+      "source": [
+        "brain"
+      ],
+      "locator": "section on turbulence / coupled oscillators",
+      "answerable": true
+    },
+    {
+      "id": "q02",
+      "type": "simple",
+      "question": "According to the brain-modelling essay, roughly how much energy does the human brain run on?",
+      "reference_answer": "About the energy of four bananas a day.",
+      "source": [
+        "brain"
+      ],
+      "locator": "climate-modelling analogy",
+      "answerable": true
+    },
+    {
+      "id": "q03",
+      "type": "simple",
+      "question": "Which 2026 preprint is cited for predicting depression and anxiety in adolescents, and how far ahead did it predict?",
+      "reference_answer": "'A Canary in the Mind' (2026); interference levels predicted symptoms about one year later.",
+      "source": [
+        "brain"
+      ],
+      "locator": "section on emotion / mental illness",
+      "answerable": true
+    },
+    {
+      "id": "q04",
+      "type": "simple",
+      "question": "Who first named Neanderthals as a distinct species, Homo neanderthalensis, and in what year?",
+      "reference_answer": "The Irish geologist William King, in 1864.",
+      "source": [
+        "neanderthal"
+      ],
+      "locator": "section 'Neanderthals were not born ape-men'",
+      "answerable": true
+    },
+    {
+      "id": "q05",
+      "type": "simple",
+      "question": "Roughly what percentage of the DNA of people outside Africa comes from Neanderthals?",
+      "reference_answer": "About 2 per cent.",
+      "source": [
+        "neanderthal"
+      ],
+      "locator": "paragraph on Pääbo's 2010 draft genome",
+      "answerable": true
+    },
+    {
+      "id": "q06",
+      "type": "simple",
+      "question": "Which French palaeontologist wrote the monograph on the 'Old Man of La Chapelle' skeleton?",
+      "reference_answer": "Marcellin Boule (skeleton found 1908).",
+      "source": [
+        "neanderthal"
+      ],
+      "locator": "paragraph on La Chapelle and Kupka",
+      "answerable": true
+    },
+    {
+      "id": "q07",
+      "type": "simple",
+      "question": "What is CASP and how often is it held?",
+      "reference_answer": "Critical Assessment of protein Structure Prediction, a competition held every two years (biennial).",
+      "source": [
+        "alphafold"
+      ],
+      "locator": "paragraph on AlphaFold entering CASP",
+      "answerable": true
+    },
+    {
+      "id": "q08",
+      "type": "simple",
+      "question": "What was the first protein whose structure was solved by X-ray crystallography, and who published it?",
+      "reference_answer": "Myoglobin, published by John Kendrew in 1958 (shared 1962 Nobel in chemistry).",
+      "source": [
+        "alphafold"
+      ],
+      "locator": "paragraph after the myoglobin figure",
+      "answerable": true
+    },
+    {
+      "id": "q09",
+      "type": "simple",
+      "question": "Which award did The Liberal Tradition in America win in 1977, and who were the only earlier winners?",
+      "reference_answer": "The Benjamin E Lippincott Award; the only previous winners were Hannah Arendt and Karl Popper.",
+      "source": [
+        "hartz"
+      ],
+      "locator": "early section on the book's reception",
+      "answerable": true
+    },
+    {
+      "id": "q10",
+      "type": "simple",
+      "question": "Where and when did Louis Hartz die?",
+      "reference_answer": "In Istanbul, on 20 January 1986.",
+      "source": [
+        "hartz"
+      ],
+      "locator": "closing section",
+      "answerable": true
+    },
+    {
+      "id": "q11",
+      "type": "multi_step",
+      "question": "What is Levinthal's paradox, and why does the essay say protein structure prediction suits AI?",
+      "reference_answer": "A 100-amino-acid protein with 3 states per residue has ~5x10^47 conformations; brute-force search would take longer than the age of the universe, yet proteins fold in fractions of a second. AI suits it because it is a huge combinatorial search space with lots of public training data (Protein Data Bank).",
+      "source": [
+        "alphafold"
+      ],
+      "locator": "Levinthal paragraph + following paragraph",
+      "answerable": true
+    },
+    {
+      "id": "q12",
+      "type": "multi_step",
+      "question": "Why does Greslehner argue AlphaFold did not solve the protein folding problem?",
+      "reference_answer": "It predicts structures but does not explain how or why proteins fold; it has blind spots (multimeric and transmembrane proteins, chaperones, post-translational modifications, intrinsically unstructured proteins, folding dynamics), and the 1:1 sequence-to-structure assumption (Anfinsen's dogma) does not always hold.",
+      "source": [
+        "alphafold"
+      ],
+      "locator": "middle section on hype and limits",
+      "answerable": true
+    },
+    {
+      "id": "q13",
+      "type": "multi_step",
+      "question": "How do William Golding's The Inheritors and Jean Auel's The Clan of the Cave Bear differ in research and in their portrayal of Neanderthals?",
+      "reference_answer": "Golding (1955) did no research yet made Neanderthals sympathetic victims of Cro-Magnon violence; Auel (1980) claimed extensive research but kept them ugly, brutish and incapable of growth, reviving old stereotypes.",
+      "source": [
+        "neanderthal"
+      ],
+      "locator": "paragraphs on Golding and Auel",
+      "answerable": true
+    },
+    {
+      "id": "q14",
+      "type": "multi_step",
+      "question": "According to Hartz, what were the two faces of American nationalism, and which figure symbolises each?",
+      "reference_answer": "Charm: the promise of entrepreneurial success, symbolised by Horatio Alger's stories. Terror: policing of anti-capitalist ideas and red scares, symbolised by Attorney General A Mitchell Palmer.",
+      "source": [
+        "hartz"
+      ],
+      "locator": "sections on Alger and Palmer",
+      "answerable": true
+    },
+    {
+      "id": "q15",
+      "type": "multi_step",
+      "question": "In the brain-modelling essay, how does the pleasure cycle relate to the halting problem, and what happens when the cycle breaks down?",
+      "reference_answer": "The cycle runs wanting, liking, then satiety; satiety is described as evolution's answer to the halting problem (it tells the system when to stop). Dysregulated wanting leads to addiction; a collapse of wanting and liking is anhedonia, as in depression.",
+      "source": [
+        "brain"
+      ],
+      "locator": "section on pleasure and eudaimonia",
+      "answerable": true
+    },
+    {
+      "id": "q16",
+      "type": "multi_step",
+      "question": "Which two of the four essays were edited by Nigel Warburton, and who wrote each?",
+      "reference_answer": "The brain-modelling essay (Morten Kringelbach and Gustavo Deco) and the AlphaFold essay (Gregor Greslehner).",
+      "source": [
+        "brain",
+        "alphafold"
+      ],
+      "locator": "header/byline of each essay",
+      "answerable": true
+    },
+    {
+      "id": "q17",
+      "type": "multi_step",
+      "question": "Which was published first, the Neanderthal essay or the Louis Hartz essay, and who edited each one?",
+      "reference_answer": "The Hartz essay was first (14 December 2026, edited by Sam Haselby); the Neanderthal essay followed on 21 December 2026, edited by Pam Weintraub.",
+      "source": [
+        "neanderthal",
+        "hartz"
+      ],
+      "locator": "header/footer of each essay",
+      "answerable": true
+    },
+    {
+      "id": "q18",
+      "type": "multi_step",
+      "question": "The brain-modelling and AlphaFold essays both ask whether a model gives understanding. How do their positions differ?",
+      "reference_answer": "The brain essay embraces Feynman's 'What I cannot create, I do not understand': building whole-brain models is a route to understanding. The AlphaFold essay argues good prediction is not understanding: AlphaFold predicts shapes without explaining why proteins fold.",
+      "source": [
+        "brain",
+        "alphafold"
+      ],
+      "locator": "brain: Feynman opening; alphafold: limits section",
+      "answerable": true
+    },
+    {
+      "id": "q19",
+      "type": "calculation",
+      "question": "How many years passed between the discovery of the Neanderthal skullcap in the German cave and the publication of the draft Neanderthal genome?",
+      "reference_answer": "154 years (1856 to 2010).",
+      "source": [
+        "neanderthal"
+      ],
+      "locator": "1856 discovery; 2010 genome",
+      "answerable": true
+    },
+    {
+      "id": "q20",
+      "type": "calculation",
+      "question": "How many years after the draft Neanderthal genome did Svante Pääbo receive his Nobel Prize?",
+      "reference_answer": "12 years (2010 to 2022).",
+      "source": [
+        "neanderthal"
+      ],
+      "locator": "Pääbo paragraph",
+      "answerable": true
+    },
+    {
+      "id": "q21",
+      "type": "calculation",
+      "question": "How many years separate Anfinsen's Nobel Prize and the Nobel Prize won by AlphaFold's lead researchers?",
+      "reference_answer": "52 years (1972 to 2024).",
+      "source": [
+        "alphafold"
+      ],
+      "locator": "Anfinsen paragraph; opening section",
+      "answerable": true
+    },
+    {
+      "id": "q22",
+      "type": "calculation",
+      "question": "How many years after publication did The Liberal Tradition in America win the Lippincott Award?",
+      "reference_answer": "22 years (1955 to 1977).",
+      "source": [
+        "hartz"
+      ],
+      "locator": "opening section; reception section",
+      "answerable": true
+    },
+    {
+      "id": "q23",
+      "type": "calculation",
+      "question": "How many years after Mary Shelley's Frankenstein was Guillermo del Toro's adaptation released?",
+      "reference_answer": "207 years (1818 to 2025).",
+      "source": [
+        "brain"
+      ],
+      "locator": "Frankenstein section near the end",
+      "answerable": true
+    },
+    {
+      "id": "q24",
+      "type": "calculation",
+      "question": "Using the essay's figure of about 5x10^47 conformations checked at one million per second, roughly how many years would a brute-force search take?",
+      "reference_answer": "About 5x10^41 seconds, i.e. roughly 1.6x10^34 years (using ~3.15x10^7 seconds per year).",
+      "source": [
+        "alphafold"
+      ],
+      "locator": "Levinthal paragraph",
+      "answerable": true
+    },
+    {
+      "id": "q25",
+      "type": "unanswerable",
+      "question": "What GDT score did AlphaFold achieve at CASP in 2020?",
+      "reference_answer": "Not stated in the documents.",
+      "source": [
+        "alphafold"
+      ],
+      "locator": "",
+      "answerable": false
+    },
+    {
+      "id": "q26",
+      "type": "unanswerable",
+      "question": "How many Neanderthal individuals were sequenced for the 2010 draft genome?",
+      "reference_answer": "Not stated in the documents.",
+      "source": [
+        "neanderthal"
+      ],
+      "locator": "",
+      "answerable": false
+    },
+    {
+      "id": "q27",
+      "type": "unanswerable",
+      "question": "What was the topic of Louis Hartz's PhD dissertation?",
+      "reference_answer": "Not stated in the documents.",
+      "source": [
+        "hartz"
+      ],
+      "locator": "",
+      "answerable": false
+    },
+    {
+      "id": "q28",
+      "type": "unanswerable",
+      "question": "In which year was Gustavo Deco born?",
+      "reference_answer": "Not stated in the documents.",
+      "source": [
+        "brain"
+      ],
+      "locator": "",
+      "answerable": false
+    },
+    {
+      "id": "q29",
+      "type": "unanswerable",
+      "question": "How much did 23andMe charge for its Neanderthal Ancestry Report?",
+      "reference_answer": "Not stated in the documents.",
+      "source": [
+        "neanderthal"
+      ],
+      "locator": "",
+      "answerable": false
+    },
+    {
+      "id": "q30",
+      "type": "unanswerable",
+      "question": "How much money did Google DeepMind spend developing AlphaFold?",
+      "reference_answer": "Not stated in the documents.",
+      "source": [
+        "alphafold"
+      ],
+      "locator": "",
+      "answerable": false
+    }
+  ]
+}

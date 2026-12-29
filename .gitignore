@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+results/cache/
+# the essays are copyrighted: keep them (and text made from them) off GitHub
+data/
